@@ -5,7 +5,7 @@ A multi-agent AI interview simulator built using Google Gemini and LangGraph.
 The system includes HR, Technical, and Behavioral interviewer agents, each equipped with company-specific question profiles (Google, Meta, Amazon).
 It supports sequential multi-agent workflows, memory, company-aware evaluation, and generates structured interview feedback reports.
 
-This project is developed as part of the **Google x Kaggle AI Agents Intensive Capstone (Nov 2025)**.
+
 
 ---
 
@@ -187,17 +187,4 @@ python main.py
 | Context engineering           | Custom prompting + company-specific context     |
 | Observability                 | Modular architecture with logs                  |
 | Evaluation                    | Automatic scoring and final report              |
-
----
-
-## **8. License**
-
-Released under the **MIT License**.
-
----
-
-## **9. Acknowledgements**
-
-This project was created as part of the **Google AI Agents Intensive x Kaggle Capstone Program (2025)**.
----
 
