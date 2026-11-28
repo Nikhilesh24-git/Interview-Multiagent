@@ -1,0 +1,4 @@
+google-genai>=1.55,<3
+langgraph>=1,<2
+python-dotenv>=1,<2
+pydantic>=2,<3
